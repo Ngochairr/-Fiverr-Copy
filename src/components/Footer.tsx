@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Footer(){return <footer className="footer mt-5"><div className="container py-5"><div className="d-flex flex-column flex-md-row justify-content-between gap-3"><Link className="brand" href="/">skill<span>hub</span><i>.</i></Link><span className="text-secondary">A project marketplace demo · Made for creators</span></div><hr/><div className="small text-secondary">© 2026 Fiverr. Demo project — not affiliated with Fiverr.</div></div></footer>}
